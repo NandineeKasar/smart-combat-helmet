@@ -1,0 +1,6 @@
+*.zip
+*.log
+*.onnx
+__pycache__/
+logs/
+emergency_log.txt

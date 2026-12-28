@@ -1,0 +1,7 @@
+# Smart Combat Helmet — Python Requirements
+# Install with: pip3 install -r requirements.txt
+
+twilio>=8.0.0
+smbus2>=0.4.3
+RPi.GPIO>=0.7.1
+pyserial>=3.5
